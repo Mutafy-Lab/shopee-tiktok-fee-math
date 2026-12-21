@@ -1,0 +1,29 @@
+{
+  "name": "shopee-tiktok-fee-math",
+  "version": "1.0.0",
+  "description": "Zero-dependency 2026 Shopee MY (8% SST + RM0.50 support fee), TikTok Shop affiliate ROAS, Lazada, 1688 China landed cost, and Bambu Lab 3D print profit math.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "homepage": "https://mutafy-lab.github.io/profit/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mutafy-Lab/shopee-tiktok-fee-math.git"
+  },
+  "keywords": [
+    "shopee",
+    "shopee-malaysia",
+    "tiktok-shop",
+    "lazada",
+    "1688",
+    "landed-cost",
+    "profit-calculator",
+    "break-even-roas",
+    "bambu-lab",
+    "3d-printing",
+    "sst"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  }
+}
